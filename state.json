@@ -1,0 +1,63 @@
+{
+  "version": 8,
+  "files": {
+    "cli.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "style_guide.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "document_processor.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "reporter.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "corrector.py": {
+      "name": "corrector.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [
+        "document_processor.py",
+        "style_guide.py"
+      ],
+      "failures": 1
+    },
+    "config_loader.py": {
+      "name": "config_loader.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [],
+      "failures": 2
+    },
+    "guide_validator.py": {
+      "name": "guide_validator.py",
+      "module": "core",
+      "dependencies": [
+        "config_loader.py"
+      ],
+      "status": "skipped",
+      "failures": 2
+    },
+    "format_handlers.py": {
+      "name": "format_handlers.py",
+      "module": "core",
+      "dependencies": [],
+      "status": "completed",
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-05-29T13:35:31.063849"
+}
